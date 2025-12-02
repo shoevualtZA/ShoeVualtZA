@@ -1,0 +1,50 @@
+[
+  {
+    "id": "new-product",
+    "name": "dunks",
+    "price": 600.0,
+    "description": "shoes",
+    "category": "nike",
+    "sizeRange": "l-2",
+    "status": "In Vault",
+    "statusClass": "in-stock",
+    "imageLabel": "hero-3",
+    "imagePath": "img/caro/hero-3.png"
+  },
+  {
+    "id": "dunks-2",
+    "name": "dunks-2",
+    "price": 50.0,
+    "description": "shoes",
+    "category": "nike",
+    "sizeRange": "1-2",
+    "status": "In Vault",
+    "statusClass": "in-stock",
+    "imageLabel": "Add Image",
+    "imagePath": "img/caro/hero-2.png"
+  },
+  {
+    "id": "dunks-3",
+    "name": "dunks-3",
+    "price": 50.0,
+    "description": "shoes",
+    "category": "nike",
+    "sizeRange": "m-l",
+    "status": "In Vault",
+    "statusClass": "in-stock",
+    "imageLabel": "Add Image",
+    "imagePath": "img/caro/hero-1.png"
+  },
+  {
+    "id": "dunks-4",
+    "name": "dunks-4",
+    "price": 800.0,
+    "description": "",
+    "category": "nike",
+    "sizeRange": "6-9",
+    "status": "In Vault",
+    "statusClass": "in-stock",
+    "imageLabel": "Add Image",
+    "imagePath": "img/caro/hero-4.png"
+  }
+]
