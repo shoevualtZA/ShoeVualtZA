@@ -1,220 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ShoeVault ZA – Luxury Sneakers</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MooiNooiMix Marketplace</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛍️</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 50px;
+        }
+
+        .choice-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .choice-btn {
+            padding: 30px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .choice-btn .icon {
+            font-size: 48px;
+        }
+
+        .choice-btn .text-content {
+            text-align: left;
+            flex: 1;
+        }
+
+        .choice-btn .title {
+            display: block;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .choice-btn .description {
+            display: block;
+            font-size: 13px;
+            font-weight: 400;
+            opacity: 0.8;
+        }
+
+        .buy-btn {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+        }
+
+        .buy-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(79, 172, 254, 0.4);
+        }
+
+        .sell-btn {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ff8e53 100%);
+            color: white;
+        }
+
+        .sell-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+        }
+
+        .footer-text {
+            color: #999;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+    </style>
 </head>
 <body>
-  <div class="page-gradient"></div>
+    <div class="container">
+        <div class="logo">🛍️</div>
+        <h1>MooiNooiMix</h1>
+        <p class="subtitle">Your Local Marketplace</p>
 
-  <header class="site-header" id="top">
-    <div class="logo">
-      <img src="logo.png" alt="ShoeVault ZA" class="logo-image" />
-      <span class="logo-text">
-        <span class="logo-title">ShoeVault ZA</span>
-        <span class="logo-subtitle">Curated Luxury Sneakers</span>
-      </span>
-    </div>
+        <div class="choice-buttons">
+            <a href="buyer.html" class="choice-btn buy-btn">
+                <span class="icon">🛒</span>
+                <div class="text-content">
+                    <span class="title">I want to buy</span>
+                    <span class="description">Browse products & businesses</span>
+                </div>
+            </a>
 
-    <nav class="nav">
-      <a href="#collections" class="nav-link">Collections</a>
-      <a href="#story" class="nav-link">Our Story</a>
-      <a href="#vault" class="nav-link">The Vault</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
-
-    <div class="nav-actions">
-      <button class="icon-button" id="cartButton" aria-label="Cart">
-        <span class="icon-bag">&#128092;</span>
-        <span class="cart-count" id="cartCount">0</span>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">Nationwide</p>
-        <h1>Where rare heat <span class="accent">meets</span> timeless luxury.</h1>
-        <p class="hero-text">
-          ShoeVault ZA is a private vault of hand‑picked sneakers: limited drops,
-          premium materials, and silhouettes that never lose their edge.
-        </p>
-        <div class="hero-actions">
-          <a href="#vault" class="btn btn-primary">Enter the Vault</a>
-        </div>
-      </div>
-
-      <div class="hero-showcase">
-        <div class="glass-card primary-card hero-scroll-tilt" id="heroCard">
-          <div class="product-media placeholder-media carousel" id="heroCarousel">
-            <div class="carousel-inner" id="heroCarouselInner">
-              <!-- Images from img/caro will be rotated here by script.js -->
-              <span>Hero Carousel</span>
-            </div>
-          </div>
-          <div class="card-body">
-            <h3>ZA Exclusive Tier</h3>
-            <p>Hand‑curated drops reserved for South African clientele.</p>
-          </div>
+            <a href="seller.html" class="choice-btn sell-btn">
+                <span class="icon">💼</span>
+                <div class="text-content">
+                    <span class="title">I want to sell</span>
+                    <span class="description">Post & manage your listings</span>
+                </div>
+            </a>
         </div>
 
-      </div>
-    </section>
-
-    <!-- VAULT / PRODUCTS -->
-    <section class="section section-vault" id="vault">
-      <div class="section-header">
-        <p class="eyebrow">The Vault</p>
-        <h2>Preview of featured pairs.</h2>
-        <p class="section-text">
-          Welcome to the ShoeVault ZA sneaker gallery — a focused selection of
-          brand-name sneakers that blend comfort, quality, and effortless style
-          for every occasion.
-        </p>
-      </div>
-
-      <div class="filters" id="filters"></div>
-
-      <div class="product-grid" id="productGrid">
-        <!-- Product cards are injected by script.js based on a simple data array. -->
-      </div>
-    </section>
-
-    <!-- STORY -->
-    <section class="section section-split" id="story">
-      <div class="section-media placeholder-media large">
-        <img src="logo.png" alt="ShoeVault ZA" class="logo-image" />
-      </div>
-      <div class="section-copy">
-        <p class="eyebrow">Sourced in ZA, worn worldwide</p>
-        <h2>The vault started with one pair in Braamfontein.</h2>
-        <p class="section-text">
-          ShoeVault ZA began in Mooinooi, hunting down hard‑to‑find pairs for a
-          small circle of friends. The demand never slowed. Today the vault
-          serves clients nationwide, but the philosophy stays the same: small
-          batches, no shortcuts, and obsessive quality control.
-        </p>
-      </div>
-    </section>
-
-    <!-- CONTACT / CTA -->
-    <section class="section section-contact" id="contact">
-      <div class="contact-card">
-        <div class="contact-copy">
-          <p class="eyebrow">Private access</p>
-          <h2>Reserve your place in the next drop.</h2>
-          <p class="section-text">
-            Drop your details and preferred size range. We’ll send a
-            private link to upcoming releases before they hit the main feed.
-          </p>
-        </div>
-        <form class="contact-form" id="contactForm">
-          <div class="form-row">
-            <label>
-              Full Name
-              <input type="text" name="name" placeholder="e.g. Thando M." required />
-            </label>
-            <label>
-              Email
-              <input type="email" name="email" placeholder="you@example.com" required />
-            </label>
-          </div>
-          <div class="form-row">
-            <label>
-              Region
-              <input type="text" name="region" placeholder="Johannesburg, Cape Town, Durban..." />
-            </label>
-            <label>
-              Size Range
-              <input type="text" name="sizes" placeholder="EU 41–44" />
-            </label>
-          </div>
-          <label>
-            Notes
-            <textarea name="notes" rows="3" placeholder="Tell us what you’re hunting for..."></textarea>
-          </label>
-          <div class="form-footer">
-            <button type="submit" class="btn btn-primary">Request Access</button>
-            <p class="form-note">By submitting, you agree to curated, low‑volume email only.</p>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-main">
-      <div>
-        <div class="logo footer-logo">
-          <img src="logo.png" alt="ShoeVault ZA" class="logo-image" />
-          <span class="logo-text">
-            <span class="logo-title">ShoeVault ZA</span>
-            <span class="logo-subtitle">Curated Luxury Sneakers</span>
-          </span>
-        </div>
-        <p class="footer-text">
-          A private vault of brand sneakers, curated in South Africa and
-          shipped discreetly nationwide.
-        </p>
-      </div>
-      <div class="footer-columns">
-        <div class="footer-column">
-          <h4>Visit</h4>
-          <p>By appointment only<br />Sandton & Cape Town</p>
-        </div>
-        <div class="footer-column">
-          <h4>Connect</h4>
-          <p>Instagram / Threads / TikTok<br />@shoevaultza</p>
-        </div>
-        <div class="footer-column">
-          <h4>Support</h4>
-          <p>Concierge WhatsApp<br />+27 • On request</p>
-        </div>
-      </div>
+        <p class="footer-text">Choose your marketplace experience</p>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> ShoeVault ZA. All rights reserved.</span>
-      <span class="made-by">Made by the networKING</span>
-    </div>
-  </footer>
-
-  <!-- CART DRAWER -->
-  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
-    <div class="cart-header">
-      <h3>Your Vault</h3>
-      <button class="icon-button" id="closeCart" aria-label="Close cart">✕</button>
-    </div>
-    <div class="cart-body" id="cartItems">
-      <p class="cart-empty">Your vault is empty. Start adding heat.</p>
-    </div>
-    <div class="cart-footer">
-      <div class="cart-total-row">
-        <span>Total</span>
-        <span id="cartTotal">R0</span>
-      </div>
-      <button class="btn btn-primary btn-full" id="checkoutButton">Request Private Invoice</button>
-      <p class="cart-note">All orders undergo manual review for authenticity and sizing support.</p>
-    </div>
-  </aside>
-
-  <!-- OVERLAY -->
-  <div class="overlay" id="overlay"></div>
-
-  <!-- MINI MODAL FOR TOUR & FORM CONFIRMATION -->
-  <div class="modal" id="modal" aria-hidden="true">
-    <div class="modal-content">
-      <button class="icon-button modal-close" id="modalClose" aria-label="Close">✕</button>
-      <div id="modalBody"></div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
